@@ -17,7 +17,8 @@ Waterfall. The scope of the application is small (4 core CLI features), the requ
 | :--- | :--- | :--- |
 | 1–2 | Plan | `docs/01_plan.md` |
 | 3–4 | Requirements | `docs/02_requirements.md` |
-| 5–6 | Use Case & Design | `docs/03_use_case.md`, `docs/04_design.md` |
-| 7–11 | Code | Working CLI app (`src/`) |
-| 12–13 | Test | `docs/05_test.md` & bug fixes |
-| 14 | Presentation | Final review & demo preparation |
+| 5–6 | Use Case | `docs/03_use_case/use_cases.md`, `use_case_diagram.png` |
+| 7–8 | Design | `docs/04_design.md` |
+| 9–11 | Code | `src/` & `README.md` |
+| 12–13 | Test | `docs/05_testing.md` & bug fixes |
+| 14 | Presentation | `docs/slides.pdf` & live demo |
