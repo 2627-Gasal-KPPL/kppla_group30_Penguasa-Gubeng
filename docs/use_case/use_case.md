@@ -3,26 +3,26 @@
 ## Aktor
 | Aktor | Tipe | Deskripsi |
 | :--- | :--- | :--- |
-| Mahasiswa/students (user) | Primer | User yang mengoperasikan aplikasi melalui terminal |
+| User | Primer | User yang mengoperasikan aplikasi melalui terminal |
 | File system (expenses.json) | Sekunder | Penyimpanan data pengeluaran dan pengaturan budget |
 
 ## Daftar usecase
 | ID | Usecase | Aktor | Requirement |
 | :--- | :--- | :--- | :--- |
-| UC1 | Tambah pengeluaran | Mahasiswa | R1, R7 |
-| UC2 | Lihat daftar pengeluaran | Mahasiswa | R2 |
-| UC3 | Hapus pengeluaran | Mahasiswa | R3, R7 |
-| UC4 | Atur budget bulanan | Mahasiwa | R4, R7 |
+| UC1 | Tambah pengeluaran | User | R1, R7 |
+| UC2 | Lihat daftar pengeluaran | User | R2 |
+| UC3 | Hapus pengeluaran | User | R3, R7 |
+| UC4 | Atur budget bulanan | User | R4, R7 |
 | UC5 | Cek peringatan budget | System | R4 |
-| UC6 | Hitung split bill | Mahasiswa | R5 |
-| UC7 | Lihat ringkasan per kategori | Mahasiswa | R6 |
+| UC6 | Hitung split bill | User | R5 |
+| UC7 | Lihat ringkasan per kategori | User | R6 |
 | UC8 | Muat data otomatis | System | R7 |
 
 ## Deskripsi usecase
 ### UC1 : Tambah pengeluaran
 | Item | Keterangan |
 | :--- | :--- |
-| Aktor | Mahasiswa |
+| Aktor | User |
 | Requirement | R1, R7 |
 | Kondisi awal | Aplikasi sedang berjalan |
 | Kondisi akhir | Pengeluaran baru tersimpan dengan ID unik di expenses.json |
@@ -44,7 +44,7 @@ Alur alternatif :
 ### UC2 : Lihat daftar pengeluaran
 | Item | Keterangan |
 | :--- | :--- |
-| Aktor | Mahasiswa |
+| Aktor | User |
 | Requirement | R2 |
 | Kondisi awal | Aplikasi sedang berjalan |
 | Kondisi akhir | Daftar pengeluaran ditampilkan, data tidak berubah |
@@ -61,7 +61,7 @@ Alur alternatif :
 ### UC3 : Hapus pengeluaran
 | Item | Keterangan |
 | :--- | :--- |
-| Aktor | Mahasiswa |
+| Aktor | User |
 | Requirement | R3, R7 |
 | Kondisi awal | Minimal ada satu pengeluaran tercatat |
 | Kondisi akhir | Pengeluaran dengan ID terkait terhapus dari expenses.json |
@@ -82,7 +82,7 @@ Alur alternatif :
 ### UC4 : Atur budget bulanan
 | Item | Keterangan |
 | :--- | :--- |
-| Aktor | Mahasiswa |
+| Aktor | User |
 | Requirement | R4, R7 |
 | Kondisi awal | Aplikasi sedang berjalan |
 | Kondisi akhir | Batas budget bulanan tersimpan di expenses.json |
@@ -120,7 +120,7 @@ Alur alternatif :
 ### UC6 : Hitung split bill
 | Item | Keterangan |
 | :--- | :--- |
-| Aktor | Mahasiswa |
+| Aktor | User |
 | Requirement | R5 |
 | Kondisi awal | Aplikasi sedang berjalan |
 | Kondisi akhir | Nominal per orang ditampilkan, data tidak disimpan |
@@ -141,7 +141,7 @@ Alur alternatif :
 ### UC7 : Lihat ringkasan per kategori
 | Item | Keterangan |
 | :--- | :--- |
-| Aktor | Mahasiswa |
+| Aktor | User |
 | Requirement | R6 |
 | Kondisi awal | Aplikasi sedang berjalan |
 | Kondisi akhir | Ringkasan per kategori ditampilkan, data tidak berubah |
