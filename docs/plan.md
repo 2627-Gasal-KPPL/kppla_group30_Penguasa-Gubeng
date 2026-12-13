@@ -1,7 +1,7 @@
 # Project Plan: SplitSpend CLI
 
 ## Problem and Users
-Students often struggle to track daily expenses, stay within their monthly allowance, and accurately split group bills when hanging out or managing small event budgets. The app is designed for university students who want a fast, lightweight terminal tool to log personal spending and calculate shared expenses without switching to heavy spreadsheet apps.
+Many people often struggle to track daily expenses, stay within their monthly allowance, and accurately split group bills when hanging out or managing small event budgets. The app is designed for university students who want a fast, lightweight terminal tool to log personal spending and calculate shared expenses without switching to heavy spreadsheet apps.
 
 ## SDLC Method
 Waterfall. The scope of the application is small (4 core CLI features), the requirements are clear from the beginning, and the 2-week timeline fits a sequential step-by-step workflow from planning to testing.
