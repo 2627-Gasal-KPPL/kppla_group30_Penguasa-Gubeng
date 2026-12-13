@@ -15,10 +15,9 @@ Waterfall. The scope of the application is small (4 core CLI features), the requ
 ## Schedule
 | Day | Step | Output |
 | :--- | :--- | :--- |
-| 1–2 | Plan | `docs/01_plan.md` |
-| 3–4 | Requirements | `docs/02_requirements.md` |
-| 5–6 | Use Case | `docs/03_use_case/use_cases.md`, `use_case_diagram.png` |
-| 7–8 | Design | `docs/04_design.md` |
-| 9–11 | Code | `src/` & `README.md` |
-| 12–13 | Test | `docs/05_testing.md` & bug fixes |
-| 14 | Presentation | `docs/slides.pdf` & live demo |
+| 1 | Plan & Requirements | `docs/01_plan.md`, `docs/02_requirements.md` |
+| 2 | Use Case & Design | `docs/03_use_case/use_cases.md`, `use_case_diagram.png`, `docs/04_design.md` |
+| 3-4 | Code | `src/` & `README.md` |
+| 5 | Test | `docs/05_testing.md` & bug fixes |
+| 6 | Presentation Prep | `docs/slides.pdf` & demo rehearsal |
+| 7 | Presentation | Presentation |
