@@ -1,12 +1,12 @@
 # Requirements: SplitSpend
 
-## What the App Must Do
-| ID | Requirement |
+## Fitur yang Harus Dimiliki Aplikasi
+| ID | Kebutuhan (Requirement) |
 | :--- | :--- |
-| R1 | User can add a new expense with an amount, category, and description |
-| R2 | User can view a list of all recorded expenses |
-| R3 | User can delete an expense by its ID number |
-| R4 | User can set a monthly budget limit and see a warning when total expenses exceed 80% of the limit |
-| R5 | User can calculate an equal split bill by entering the total amount and number of people |
-| R6 | User can view a spending summary grouped by category |
-| R7 | Expenses and budget settings are saved to `expenses.json` and loaded automatically at start |
+| R1 | Pengguna dapat menambahkan pengeluaran baru beserta nominal, kategori, dan deskripsi |
+| R2 | Pengguna dapat melihat daftar seluruh pengeluaran yang telah tercatat |
+| R3 | Pengguna dapat menghapus pengeluaran berdasarkan nomor ID-nya |
+| R4 | Pengguna dapat mengatur batas anggaran (budget) bulanan dan melihat peringatan ketika total pengeluaran melebihi 80% dari batas tersebut |
+| R5 | Pengguna dapat menghitung pembagian tagihan (split bill) secara merata dengan memasukkan total tagihan dan jumlah orang |
+| R6 | Pengguna dapat melihat ringkasan pengeluaran yang dikelompokkan berdasarkan kategori |
+| R7 | Data pengeluaran dan pengaturan anggaran disimpan ke file `expenses.json` serta dimuat secara otomatis saat aplikasi dijalankan |
